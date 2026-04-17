@@ -1,0 +1,9 @@
+*.txt
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output directories (pulled device files)
+*/
